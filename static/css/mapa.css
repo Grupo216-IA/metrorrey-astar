@@ -1,0 +1,138 @@
+
+/* Contenedor principal del mapa */
+#mapa {
+    position: relative;
+}
+
+/* Dimensiones adaptables del mapa SVG */
+#plano-metro {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 80vh;
+}
+
+/* Contenedor de la leyenda */
+.leyenda-mapa {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1;
+
+    background-color: white;
+    color: var(--color-texto);
+
+    padding: 8px 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+    font-size: 10px;
+    width: 170px;
+    box-sizing: border-box;
+}
+
+/* Título de la leyenda */
+.leyenda-mapa h3 {
+    margin: 0 0 6px 0;
+    color: var(--color-primario);
+    font-size: 13px;
+}
+
+/* Cada fila de la leyenda */
+.elemento-leyenda {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 4px;
+}
+
+/* Última fila de la leyenda */
+.elemento-leyenda:last-child {
+    margin-bottom: 0;
+}
+
+/* Aspecto común de las líneas */
+.linea-leyenda {
+    width: 20px;
+    height: 4px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* Colores de las líneas */
+.linea-1 {
+    background-color: var(--color-l1);
+}
+
+.linea-2 {
+    background-color: var(--color-l2);
+}
+
+.linea-3 {
+    background-color: var(--color-l3);
+}
+
+/* Separador horizontal */
+.leyenda-mapa hr {
+    border: none;
+    border-top: 1px solid #dddddd;
+    margin: 6px 0;
+}
+
+/* Aspecto común de los símbolos */
+.simbolo-leyenda {
+    width: 20px;
+    height: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+    border-radius: 50%;
+    flex-shrink: 0;
+
+    color: white;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+/* Estación normal */
+.estacion-normal {
+    background-color: white;
+    border: 2px solid var(--color-primario);
+    transform: scale(0.55);
+}
+
+/* Estación de transbordo */
+.estacion-transbordo {
+    background-color: var(--color-primario);
+    border: 3px solid white;
+    transform: scale(0.85);
+}
+
+/* Marcador de origen */
+.marcador-origen {
+    background-color: #16803c;
+    border: 3px solid white;
+}
+
+/* Marcador de destino */
+.marcador-destino {
+    background-color: #dc2626;
+    border: 3px solid white;
+}
+
+/* Marcador de transbordo realizado */
+.marcador-transbordo {
+    background-color: #013a74;
+    border: 3px solid white;
+}
+
+/* Diseño adaptable de la leyenda */
+@media (max-width: 1075px) {
+    .leyenda-mapa {
+        position: static;
+        margin: 10px auto;
+    }
+}

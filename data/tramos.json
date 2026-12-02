@@ -1,0 +1,346 @@
+{
+    "tramos": [
+        {
+            "origen": "talleres",
+            "destino": "san_bernabe",
+            "linea": "L1",
+            "distancia_m_recta": 716,
+            "distancia_m": 762,
+            "tiempo_min": 1.46
+        },
+        {
+            "origen": "san_bernabe",
+            "destino": "unidad_modelo",
+            "linea": "L1",
+            "distancia_m_recta": 975,
+            "distancia_m": 1037,
+            "tiempo_min": 1.98
+        },
+        {
+            "origen": "unidad_modelo",
+            "destino": "aztlan",
+            "linea": "L1",
+            "distancia_m_recta": 1316,
+            "distancia_m": 1400,
+            "tiempo_min": 2.68
+        },
+        {
+            "origen": "aztlan",
+            "destino": "penitenciaria",
+            "linea": "L1",
+            "distancia_m_recta": 1108,
+            "distancia_m": 1179,
+            "tiempo_min": 2.25
+        },
+        {
+            "origen": "penitenciaria",
+            "destino": "alfonso_reyes",
+            "linea": "L1",
+            "distancia_m_recta": 803,
+            "distancia_m": 854,
+            "tiempo_min": 1.63
+        },
+        {
+            "origen": "alfonso_reyes",
+            "destino": "mitras",
+            "linea": "L1",
+            "distancia_m_recta": 1174,
+            "distancia_m": 1249,
+            "tiempo_min": 2.39
+        },
+        {
+            "origen": "mitras",
+            "destino": "simon_bolivar",
+            "linea": "L1",
+            "distancia_m_recta": 728,
+            "distancia_m": 774,
+            "tiempo_min": 1.48
+        },
+        {
+            "origen": "simon_bolivar",
+            "destino": "hospital",
+            "linea": "L1",
+            "distancia_m_recta": 794,
+            "distancia_m": 845,
+            "tiempo_min": 1.62
+        },
+        {
+            "origen": "hospital",
+            "destino": "edison",
+            "linea": "L1",
+            "distancia_m_recta": 1195,
+            "distancia_m": 1271,
+            "tiempo_min": 2.43
+        },
+        {
+            "origen": "edison",
+            "destino": "central",
+            "linea": "L1",
+            "distancia_m_recta": 919,
+            "distancia_m": 977,
+            "tiempo_min": 1.87
+        },
+        {
+            "origen": "central",
+            "destino": "cuauhtemoc",
+            "linea": "L1",
+            "distancia_m_recta": 757,
+            "distancia_m": 805,
+            "tiempo_min": 1.54
+        },
+        {
+            "origen": "cuauhtemoc",
+            "destino": "del_golfo",
+            "linea": "L1",
+            "distancia_m_recta": 1037,
+            "distancia_m": 1103,
+            "tiempo_min": 2.11
+        },
+        {
+            "origen": "del_golfo",
+            "destino": "felix_u_gomez",
+            "linea": "L1",
+            "distancia_m_recta": 1010,
+            "distancia_m": 1074,
+            "tiempo_min": 2.05
+        },
+        {
+            "origen": "felix_u_gomez",
+            "destino": "parque_fundidora",
+            "linea": "L1",
+            "distancia_m_recta": 863,
+            "distancia_m": 918,
+            "tiempo_min": 1.76
+        },
+        {
+            "origen": "parque_fundidora",
+            "destino": "y_griega",
+            "linea": "L1",
+            "distancia_m_recta": 875,
+            "distancia_m": 931,
+            "tiempo_min": 1.78
+        },
+        {
+            "origen": "y_griega",
+            "destino": "eloy_cavazos",
+            "linea": "L1",
+            "distancia_m_recta": 1564,
+            "distancia_m": 1664,
+            "tiempo_min": 3.18
+        },
+        {
+            "origen": "eloy_cavazos",
+            "destino": "lerdo_de_tejada",
+            "linea": "L1",
+            "distancia_m_recta": 1142,
+            "distancia_m": 1215,
+            "tiempo_min": 2.32
+        },
+        {
+            "origen": "lerdo_de_tejada",
+            "destino": "exposicion",
+            "linea": "L1",
+            "distancia_m_recta": 724,
+            "distancia_m": 770,
+            "tiempo_min": 1.47
+        },
+        {
+            "origen": "sendero",
+            "destino": "santiago_tapia",
+            "linea": "L2",
+            "distancia_m_recta": 1079,
+            "distancia_m": 1154,
+            "tiempo_min": 1.86
+        },
+        {
+            "origen": "santiago_tapia",
+            "destino": "san_nicolas",
+            "linea": "L2",
+            "distancia_m_recta": 776,
+            "distancia_m": 830,
+            "tiempo_min": 1.34
+        },
+        {
+            "origen": "san_nicolas",
+            "destino": "anahuac",
+            "linea": "L2",
+            "distancia_m_recta": 1443,
+            "distancia_m": 1543,
+            "tiempo_min": 2.49
+        },
+        {
+            "origen": "anahuac",
+            "destino": "universidad",
+            "linea": "L2",
+            "distancia_m_recta": 1855,
+            "distancia_m": 1984,
+            "tiempo_min": 3.2
+        },
+        {
+            "origen": "universidad",
+            "destino": "ninos_heroes",
+            "linea": "L2",
+            "distancia_m_recta": 850,
+            "distancia_m": 909,
+            "tiempo_min": 1.46
+        },
+        {
+            "origen": "ninos_heroes",
+            "destino": "regina",
+            "linea": "L2",
+            "distancia_m_recta": 1094,
+            "distancia_m": 1170,
+            "tiempo_min": 1.88
+        },
+        {
+            "origen": "regina",
+            "destino": "general_anaya",
+            "linea": "L2",
+            "distancia_m_recta": 1230,
+            "distancia_m": 1315,
+            "tiempo_min": 2.12
+        },
+        {
+            "origen": "general_anaya",
+            "destino": "cuauhtemoc",
+            "linea": "L2",
+            "distancia_m_recta": 1205,
+            "distancia_m": 1289,
+            "tiempo_min": 2.08
+        },
+        {
+            "origen": "cuauhtemoc",
+            "destino": "alameda",
+            "linea": "L2",
+            "distancia_m_recta": 1029,
+            "distancia_m": 1100,
+            "tiempo_min": 1.77
+        },
+        {
+            "origen": "alameda",
+            "destino": "fundadores",
+            "linea": "L2",
+            "distancia_m_recta": 484,
+            "distancia_m": 518,
+            "tiempo_min": 0.83
+        },
+        {
+            "origen": "fundadores",
+            "destino": "padre_mier",
+            "linea": "L2",
+            "distancia_m_recta": 601,
+            "distancia_m": 643,
+            "tiempo_min": 1.04
+        },
+        {
+            "origen": "padre_mier",
+            "destino": "general_i_zaragoza",
+            "linea": "L2",
+            "distancia_m_recta": 543,
+            "distancia_m": 581,
+            "tiempo_min": 0.94
+        },
+        {
+            "origen": "hospital_metropolitano",
+            "destino": "los_angeles",
+            "linea": "L3",
+            "distancia_m_recta": 1035,
+            "distancia_m": 1117,
+            "tiempo_min": 2.09
+        },
+        {
+            "origen": "los_angeles",
+            "destino": "ruiz_cortines",
+            "linea": "L3",
+            "distancia_m_recta": 790,
+            "distancia_m": 852,
+            "tiempo_min": 1.59
+        },
+        {
+            "origen": "ruiz_cortines",
+            "destino": "col_moderna",
+            "linea": "L3",
+            "distancia_m_recta": 579,
+            "distancia_m": 625,
+            "tiempo_min": 1.17
+        },
+        {
+            "origen": "col_moderna",
+            "destino": "metalurgicos",
+            "linea": "L3",
+            "distancia_m_recta": 1229,
+            "distancia_m": 1326,
+            "tiempo_min": 2.48
+        },
+        {
+            "origen": "metalurgicos",
+            "destino": "felix_u_gomez",
+            "linea": "L3",
+            "distancia_m_recta": 679,
+            "distancia_m": 732,
+            "tiempo_min": 1.37
+        },
+        {
+            "origen": "felix_u_gomez",
+            "destino": "col_obrera",
+            "linea": "L3",
+            "distancia_m_recta": 623,
+            "distancia_m": 672,
+            "tiempo_min": 1.25
+        },
+        {
+            "origen": "col_obrera",
+            "destino": "santa_lucia",
+            "linea": "L3",
+            "distancia_m_recta": 781,
+            "distancia_m": 843,
+            "tiempo_min": 1.57
+        },
+        {
+            "origen": "santa_lucia",
+            "destino": "general_i_zaragoza",
+            "linea": "L3",
+            "distancia_m_recta": 1236,
+            "distancia_m": 1333,
+            "tiempo_min": 2.49
+        }
+    ],
+    "transbordos": [
+        {
+            "estacion": "cuauhtemoc",
+            "lineas": [
+                "L1",
+                "L2"
+            ],
+            "tiempo_andando_min": 4,
+            "fuente_tiempo": "EST",
+            "accesible": false,
+            "fuente_accesible": "F6",
+            "verificado": false
+        },
+        {
+            "estacion": "felix_u_gomez",
+            "lineas": [
+                "L1",
+                "L3"
+            ],
+            "tiempo_andando_min": 3,
+            "fuente_tiempo": "EST",
+            "accesible": true,
+            "fuente_accesible": "F6",
+            "verificado": false
+        },
+        {
+            "estacion": "general_i_zaragoza",
+            "lineas": [
+                "L2",
+                "L3"
+            ],
+            "tiempo_andando_min": 2,
+            "fuente_tiempo": "EST",
+            "accesible": false,
+            "fuente_accesible": "F6",
+            "verificado": false
+        }
+    ]
+}

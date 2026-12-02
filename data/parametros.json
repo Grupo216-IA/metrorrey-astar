@@ -1,0 +1,6 @@
+{
+    "velocidad_max_kmh": 80,
+    "fuente_velocidad": "F11",
+    "penalizacion_criterio_transbordos_min": 115,
+    "justificacion_penalizacion": "Decisión de diseño. Con el criterio 'menos transbordos' cada transbordo suma K minutos al coste. K debe ser mayor que cualquier diferencia de tiempo posible entre dos rutas, para que una ruta con menos transbordos gane siempre. Ninguna ruta simple puede durar más que la suma de todos los tramos y transbordos de la red"
+}

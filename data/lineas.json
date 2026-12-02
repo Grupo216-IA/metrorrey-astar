@@ -1,0 +1,100 @@
+{
+    "lineas": [
+        {
+            "id": "L1",
+            "nombre": "Línea 1",
+            "origen": "talleres",
+            "destino": "exposicion",
+            "longitud_km": 18.828,
+            "fuente_longitud": "F8",
+            "tiempo_recorrido_min": 36,
+            "fuente_tiempo": "F7",
+            "frecuencia_min": [
+                {
+                    "desde": "05:00",
+                    "hasta": "10:00",
+                    "minutos": 10
+                },
+                {
+                    "desde": "10:00",
+                    "hasta": "14:30",
+                    "minutos": 15
+                },
+                {
+                    "desde": "14:30",
+                    "hasta": "22:30",
+                    "minutos": 10
+                },
+                {
+                    "desde": "22:30",
+                    "hasta": "23:55",
+                    "minutos": 15
+                }
+            ],
+            "fuente_frecuencia": "F7",
+            "primera_salida": "05:00",
+            "ultima_salida": "23:55",
+            "fuente_horario": "F7",
+            "verificado": true
+        },
+        {
+            "id": "L2",
+            "nombre": "Línea 2",
+            "origen": "sendero",
+            "destino": "general_i_zaragoza",
+            "longitud_km": 13.036,
+            "fuente_longitud": "F9",
+            "tiempo_recorrido_min": 21,
+            "fuente_tiempo": "F7",
+            "frecuencia_min": [
+                {
+                    "desde": "05:00",
+                    "hasta": "10:00",
+                    "minutos": 10
+                },
+                {
+                    "desde": "10:00",
+                    "hasta": "14:30",
+                    "minutos": 15
+                },
+                {
+                    "desde": "14:30",
+                    "hasta": "22:30",
+                    "minutos": 10
+                },
+                {
+                    "desde": "22:30",
+                    "hasta": "23:55",
+                    "minutos": 15
+                }
+            ],
+            "fuente_frecuencia": "F7",
+            "primera_salida": "05:00",
+            "ultima_salida": "23:55",
+            "fuente_horario": "F7",
+            "verificado": true
+        },
+        {
+            "id": "L3",
+            "nombre": "Línea 3",
+            "origen": "hospital_metropolitano",
+            "destino": "general_i_zaragoza",
+            "longitud_km": 7.5,
+            "fuente_longitud": "F10",
+            "tiempo_recorrido_min": 14,
+            "fuente_tiempo": "F7",
+            "frecuencia_min": [
+                {
+                    "desde": "05:00",
+                    "hasta": "23:55",
+                    "minutos": 15
+                }
+            ],
+            "fuente_frecuencia": "F7",
+            "primera_salida": "05:00",
+            "ultima_salida": "23:55",
+            "fuente_horario": "F7",
+            "verificado": true
+        }
+    ]
+}

@@ -1,0 +1,211 @@
+:root {
+    --color-l1: #f5ae35;
+    --color-l2: #69b45d;
+    --color-l3: #dc562a;
+    --color-primario: #013a74;
+    --color-fondo: #ece7de;
+    --color-texto: #1f2933;
+    --color-error: #b3261e;
+    --color-error-fondo: #fdecea;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    grid-template-rows: auto 1fr;
+}
+
+h1 {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 1rem 1.5rem;
+    background-color: var(--color-primario);
+    color: white;
+    font-size: 1.7rem;
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+}
+
+aside {
+    padding: 1.5rem;
+    margin: 1rem;
+    align-self: start;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+main {
+    padding: 1.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+select,input[type="time"] {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #c8c8c8;
+    border-radius: 8px;
+    background-color: white;
+    color: var(--color-texto);
+    font: inherit;
+}
+
+input[type="checkbox"] {
+    margin-right: 0.5rem;
+    accent-color: var(--color-primario);
+}
+
+input[type="checkbox"] + label {
+    display: inline;
+    font-weight: normal;
+}
+
+#btn-intercambiar {
+    align-self: center;
+    width: 2.3rem;
+    height: 2.3rem;
+    font-size: 1.2rem;
+    border: 1px solid #c8c8c8;
+    border-radius: 8px;
+    background-color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    transform: rotate(90deg)
+}
+
+#btn-intercambiar:hover {
+    background-color: var(--color-fondo);
+}
+
+#btn-calcular {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-primario);
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+#btn-calcular:hover {
+    filter: brightness(1.25);
+}
+
+select:focus-visible,
+input:focus-visible,
+button:focus-visible{
+    outline:  3px solid;
+    outline-color: var(--color-primario);
+    outline-offset: 2px;
+}
+
+#resumen {
+    margin-top: 1.25rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--color-fondo);
+    border-radius: 8px;
+    font-weight: 600;
+    white-space: pre-line;
+}
+
+#mensaje-error {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--color-error-fondo);
+    color: var(--color-error);
+    border-left: 4px solid var(--color-error);
+    border-radius: 8px;
+}
+
+#cargando {
+    margin-top: 1rem;
+    text-align: center;
+    font-style: italic;
+}
+
+#itinerario ol {
+    list-style: none;
+    padding: 0;
+    margin: 1.25rem 0 0;
+}
+
+#itinerario li {
+    padding: 0.6rem 0.75rem;
+    margin-bottom: 0.5rem;
+    background-color: color-mix(in srgb, var(--color-linea) 22%, white);
+    border: 1px solid;
+    border-color: color-mix(in srgb, var(--color-linea) 70%, white);
+    border-radius: 8px;
+}
+
+#itinerario li[data-linea="L1"] {
+    --color-linea: var(--color-l1);
+}
+
+#itinerario li[data-linea="L2"] {
+    --color-linea: var(--color-l2);
+}
+
+#itinerario li[data-linea="L3"] {
+    --color-linea: var(--color-l3);
+}
+
+#itinerario li.transbordo {
+    background-color: transparent;
+    border: none;
+    font-style: italic;
+    padding: 0.1rem 0.75rem 0.6rem;
+}
+
+@media (max-width: 800px) { /* diseño adaptable */
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr;
+    }
+
+    h1 {
+        padding: 0.75rem 1rem;
+        font-size: 1.4rem;
+    }
+
+    aside {
+        margin: 0.75rem;
+    }
+
+    main {
+        min-height: 50vh;
+        padding: 0.75rem;
+    }
+}

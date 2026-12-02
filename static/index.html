@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetroMonterrey</title>
+    <link rel="stylesheet" href="/static/css/estilos.css">
+    <link rel="stylesheet" href="/static/css/mapa.css">
+</head>
+<body>
+    <h1>MetroMonterrey</h1>
+    <aside>
+        <form id="formulario">
+            <div>
+                <label for="origen">Origen</label>
+                <select id="origen">
+                    <option value="">Selecciona un origen</option>
+                </select>
+            </div>
+            <div>
+                <button type="button" id="btn-intercambiar" aria-label="Intercambiar">⇄</button>
+            </div>
+            <div>
+                <label for="destino">Destino</label>
+                <select id="destino">
+                    <option value="">Selecciona un destino</option>
+                </select>
+            </div>
+            <div>
+                <label for="criterio">Criterio</label>
+                <select id="criterio">
+                    <option value="tiempo">Menor tiempo</option>
+                    <option value="transbordos">Menos transbordos</option>
+                </select>
+            </div>
+            <div>
+                <label for="hora">Hora de salida</label>
+                <input type="time" id="hora">
+            </div>
+            <div>
+                <input type="checkbox" id="accesible">
+                <label for="accesible">Movilidad reducida</label>
+            </div>
+            <div>
+                <button type="submit" id="btn-calcular">Calcular ruta</button> 
+                <!-- type="submit" para que de esta manera el botón "Calcular ruta" funcione con "Enter" tmb -->
+            </div>
+        </form>
+        <div id="mensaje-error" role="alert" hidden></div>
+        <div id="cargando" aria-live="polite" hidden>Cargando...</div>
+        <div id="resumen" aria-live="polite" hidden></div>
+        <div id="itinerario" hidden></div>
+    </aside>
+    <main> 
+       <div id="mapa"></div>
+    </main>
+    <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
